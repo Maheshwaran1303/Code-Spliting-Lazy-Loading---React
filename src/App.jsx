@@ -1,3 +1,5 @@
+// src/App.jsx
+
 import React, { useState, Suspense } from "react";
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 

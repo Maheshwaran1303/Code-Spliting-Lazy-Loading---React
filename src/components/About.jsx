@@ -1,3 +1,5 @@
+// src/components/About.jsx
+
 export default function About() {
     return (
         <div className="p-4 bg-green-100 rounded shadow">
